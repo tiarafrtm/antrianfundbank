@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="item_spacing">12dp</dimen>
+    <dimen name="section_spacing">24dp</dimen>
+    <dimen name="input_height">56dp</dimen>
+    <dimen name="button_height">52dp</dimen>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="button_radius">12dp</dimen>
+    <dimen name="icon_size">24dp</dimen>
+    <dimen name="avatar_size">48dp</dimen>
+    <dimen name="nomor_antrian_size">96sp</dimen>
+</resources>

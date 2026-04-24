@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Antrian Bank</string>
+    <string name="nama_bank">FUND BANK</string>
+    <string name="alamat_bank">Jl. Bukit Barisan, Majasari, Prabumulih Selatan</string>
+
+    <!-- Login -->
+    <string name="masuk">Masuk</string>
+    <string name="daftar">Daftar</string>
+    <string name="nik">NIK (16 digit)</string>
+    <string name="password">Kata Sandi</string>
+    <string name="belum_punya_akun">Belum punya akun? Daftar sekarang</string>
+    <string name="sudah_punya_akun">Sudah punya akun? Masuk</string>
+    <string name="lupa_password">Lupa kata sandi?</string>
+
+    <!-- Register -->
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="nomor_hp">Nomor HP</string>
+    <string name="konfirmasi_password">Konfirmasi Kata Sandi</string>
+    <string name="daftar_sekarang">Daftar Sekarang</string>
+
+    <!-- Home -->
+    <string name="selamat_datang">Selamat Datang</string>
+    <string name="ambil_antrian">Ambil Nomor Antrian</string>
+    <string name="lihat_status">Lihat Status Antrian</string>
+    <string name="keluar">Keluar</string>
+    <string name="profil">Profil Saya</string>
+
+    <!-- Layanan -->
+    <string name="pilih_layanan">Pilih Layanan</string>
+    <string name="teller">Teller</string>
+    <string name="customer_service">Customer Service</string>
+    <string name="teller_desc">Setor, tarik tunai, transfer, dan transaksi perbankan lainnya</string>
+    <string name="cs_desc">Pembukaan rekening, kartu ATM, dan informasi produk bank</string>
+
+    <!-- Status -->
+    <string name="nomor_antrian">Nomor Antrian Anda</string>
+    <string name="posisi_antrian">Posisi ke-%d</string>
+    <string name="orang_di_depan">%d orang di depan Anda</string>
+    <string name="estimasi_waktu">Estimasi: %s</string>
+    <string name="batalkan_antrian">Batalkan Antrian</string>
+    <string name="lihat_tiket">Lihat Tiket PDF</string>
+    <string name="segera_bersiap">⚡ Segera Bersiap!</string>
+    <string name="giliran_berikutnya">★ Giliran Anda Berikutnya!</string>
+    <string name="dipanggil_title">Silakan Menuju Loket!</string>
+    <string name="selesai_title">Terima Kasih!</string>
+    <string name="batal_title">Antrian Dibatalkan</string>
+
+    <!-- Error -->
+    <string name="error_server">Terjadi kesalahan, silakan coba lagi</string>
+    <string name="error_koneksi">Periksa koneksi internet Anda</string>
+    <string name="sedang_memuat">Sedang memuat...</string>
+</resources>

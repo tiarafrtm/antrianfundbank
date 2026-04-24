@@ -1,0 +1,382 @@
+[
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_activity_pilih_layanan.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\activity_pilih_layanan.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_circle_white.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_circle_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\font_poppins_bold.ttf.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\font\\poppins_bold.ttf"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_close_min.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_close_min.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_chip_red_soft.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_chip_red_soft.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_transfer.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_transfer.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_location.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_location.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_activity_selesai.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\activity_selesai.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_info_card.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_info_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_layout_help_sheet.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\layout_help_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_chevron_right.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_chevron_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_nik.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_nik.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_activity_profil.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\activity_profil.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_btn_danger.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_btn_danger.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_header_home.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_header_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\raw_bank_anim.json.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\raw\\bank_anim.json"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_chip_white.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_chip_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_item_location.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\item_location.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_check_min.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_check_min.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_close.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_close.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\font_poppins.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\font\\poppins.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_card.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_avatar_white.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_avatar_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_activity_riwayat.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\activity_riwayat.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_bottom_sheet.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_bottom_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\font_poppins_medium.ttf.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\font\\poppins_medium.ttf"
+    },
+    {
+        "merged": "com.example.antrianbank.app-debug-52:/layout_item_selection.xml.flat",
+        "source": "com.example.antrianbank.app-main-54:/layout/item_selection.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_verified.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_verified.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_teller.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_teller.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_skip.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_skip.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_item_notification.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\item_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_bottom_sheet_generic.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\bottom_sheet_generic.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_logo_antrian.png.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\logo_antrian.png"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_circle_light.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_circle_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_layout_location_sheet.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\layout_location_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_email.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_email.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_activity_tiket.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\activity_tiket.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_arrow_right.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_arrow_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_activity_status_antrian.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\activity_status_antrian.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_layout_notifications_sheet.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\layout_notifications_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_btn_primary.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_btn_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_history.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_icon_soft.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_icon_soft.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_payment.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_payment.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_item_selection.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\item_selection.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_avatar_white_large.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_avatar_white_large.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_banner2.jpg.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\banner2.jpg"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_chip_orange.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_chip_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_security.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_security.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_notification.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_circle_orange_light.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_circle_orange_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_cancel_circle.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_cancel_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_indicator_selector.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_indicator_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_icon_soft_blue.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_icon_soft_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_rounded_top_white.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_rounded_top_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_card_rounded.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_card_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_banner_blue.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_banner_blue.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_banner_orange.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_banner_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\font_poppins_regular.ttf.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\font\\poppins_regular.ttf"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\font_poppins_semibold.ttf.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\font\\poppins_semibold.ttf"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_indicator_line.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_indicator_line.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_indicator_inactive.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_indicator_inactive.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_gradient_banner.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_gradient_banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_btn_back_white.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_btn_back_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_banner1.jpg.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\banner1.jpg"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_circle_orange.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_circle_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_item_riwayat.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\item_riwayat.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_money.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_money.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_btn_outline.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_btn_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_btn_icon_white.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_btn_icon_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_item_banner_home.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\item_banner_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_cs.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_cs.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_help.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_help.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_circle_green.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_circle_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_phone.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_phone.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_bank.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_bank.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_activity_konfirmasi_antrian.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\activity_konfirmasi_antrian.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_activity_home.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\layout_bottom_sheet_cabang.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\layout\\bottom_sheet_cabang.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_badge_red.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_badge_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_input_modern.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_input_modern.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_btn_circle_orange_light.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_btn_circle_orange_light.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_header_orange.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_header_orange.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_selector_unselected.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_selector_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_check_circle.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_check_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_ic_arrow_down.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\ic_arrow_down.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-debug-52:\\drawable_bg_indicator_active.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\9.0-milestone-1\\com.example.antrianbank.app-main-54:\\drawable\\bg_indicator_active.xml"
+    }
+]

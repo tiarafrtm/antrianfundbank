@@ -1,0 +1,806 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.antrianbank"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+13-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:7:5-77
+13-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:7:22-74
+14
+15    <!-- Create a unique permission for your app and use it so only your app can receive your OneSignal messages. -->
+16    <permission
+16-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:10:5-12:47
+17        android:name="com.example.antrianbank.permission.C2D_MESSAGE"
+17-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:11:9-63
+18        android:protectionLevel="signature" />
+18-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:12:9-44
+19
+20    <uses-permission android:name="com.example.antrianbank.permission.C2D_MESSAGE" /> <!-- Required, makes sure notifications are delivered on time. -->
+20-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:14:5-79
+20-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:14:22-76
+21    <uses-permission android:name="android.permission.WAKE_LOCK" /> <!-- c2dm RECEIVE are basic requirements for push messages through Google's FCM -->
+21-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:18:5-68
+21-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:18:22-65
+22    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+22-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:19:5-82
+22-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:19:22-79
+23    <!--
+24 Required so the device vibrates on receiving a push notification.
+25         Vibration settings of the device still apply.
+26    -->
+27    <uses-permission android:name="android.permission.VIBRATE" />
+27-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:24:5-66
+27-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:24:22-63
+28    <!--
+29 Use to restore notifications the user hasn't interacted with.
+30     They could be missed notifications if the user reboots their device if this isn't in place.
+31    -->
+32    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" /> <!-- START: ShortcutBadger -->
+32-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:29:5-81
+32-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:29:22-78
+33    <!-- Samsung -->
+34    <uses-permission android:name="com.sec.android.provider.badge.permission.READ" />
+34-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:31:5-86
+34-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:31:22-83
+35    <uses-permission android:name="com.sec.android.provider.badge.permission.WRITE" /> <!-- HTC -->
+35-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:32:5-87
+35-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:32:22-84
+36    <uses-permission android:name="com.htc.launcher.permission.READ_SETTINGS" />
+36-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:33:5-81
+36-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:33:22-78
+37    <uses-permission android:name="com.htc.launcher.permission.UPDATE_SHORTCUT" /> <!-- Sony -->
+37-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:34:5-83
+37-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:34:22-80
+38    <uses-permission android:name="com.sonyericsson.home.permission.BROADCAST_BADGE" />
+38-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:35:5-88
+38-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:35:22-85
+39    <uses-permission android:name="com.sonymobile.home.permission.PROVIDER_INSERT_BADGE" /> <!-- Apex -->
+39-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:36:5-92
+39-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:36:22-89
+40    <uses-permission android:name="com.anddoes.launcher.permission.UPDATE_COUNT" /> <!-- Solid -->
+40-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:37:5-84
+40-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:37:22-81
+41    <uses-permission android:name="com.majeur.launcher.permission.UPDATE_BADGE" /> <!-- Huawei -->
+41-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:38:5-83
+41-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:38:22-80
+42    <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE" />
+42-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:39:5-91
+42-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:39:22-88
+43    <uses-permission android:name="com.huawei.android.launcher.permission.READ_SETTINGS" />
+43-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:40:5-92
+43-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:40:22-89
+44    <uses-permission android:name="com.huawei.android.launcher.permission.WRITE_SETTINGS" /> <!-- ZUK -->
+44-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:41:5-93
+44-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:41:22-90
+45    <uses-permission android:name="android.permission.READ_APP_BADGE" /> <!-- OPPO -->
+45-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:42:5-73
+45-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:42:22-70
+46    <uses-permission android:name="com.oppo.launcher.permission.READ_SETTINGS" />
+46-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:43:5-82
+46-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:43:22-79
+47    <uses-permission android:name="com.oppo.launcher.permission.WRITE_SETTINGS" /> <!-- EvMe -->
+47-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:44:5-83
+47-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:44:22-80
+48    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_READ" />
+48-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:45:5-88
+48-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:45:22-85
+49    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_WRITE" />
+49-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:46:5-89
+49-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:46:22-86
+50    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+50-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:26:5-77
+50-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:26:22-74
+51
+52    <permission
+52-->[androidx.core:core:1.13.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\16c4be3359aa2c66b20bc1566c298db5\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+53        android:name="com.example.antrianbank.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+53-->[androidx.core:core:1.13.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\16c4be3359aa2c66b20bc1566c298db5\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+54        android:protectionLevel="signature" />
+54-->[androidx.core:core:1.13.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\16c4be3359aa2c66b20bc1566c298db5\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+55
+56    <uses-permission android:name="com.example.antrianbank.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+56-->[androidx.core:core:1.13.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\16c4be3359aa2c66b20bc1566c298db5\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+56-->[androidx.core:core:1.13.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\16c4be3359aa2c66b20bc1566c298db5\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+57
+58    <application
+58-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:9:5-81:19
+59        android:name="com.example.antrianbank.AntrianBankApp"
+59-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:10:9-39
+60        android:allowBackup="true"
+60-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:11:9-35
+61        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+61-->[androidx.core:core:1.13.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\16c4be3359aa2c66b20bc1566c298db5\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+62        android:debuggable="true"
+63        android:extractNativeLibs="false"
+64        android:icon="@drawable/logo_antrian"
+64-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:12:9-46
+65        android:label="@string/app_name"
+65-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:13:9-41
+66        android:networkSecurityConfig="@xml/network_security_config"
+66-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:18:9-69
+67        android:roundIcon="@drawable/logo_antrian"
+67-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:14:9-51
+68        android:supportsRtl="true"
+68-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:15:9-35
+69        android:testOnly="true"
+70        android:theme="@style/Theme.AntrianBank"
+70-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:16:9-49
+71        android:usesCleartextTraffic="true" >
+71-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:17:9-44
+72        <activity
+72-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:21:9-29:20
+73            android:name="com.example.antrianbank.activities.SplashActivity"
+73-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:22:13-54
+74            android:exported="true"
+74-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:23:13-36
+75            android:theme="@style/Theme.AntrianBank.Splash" >
+75-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:24:13-60
+76            <intent-filter>
+76-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:25:13-28:29
+77                <action android:name="android.intent.action.MAIN" />
+77-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:26:17-69
+77-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:26:25-66
+78
+79                <category android:name="android.intent.category.LAUNCHER" />
+79-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:27:17-77
+79-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:27:27-74
+80            </intent-filter>
+81        </activity>
+82        <activity
+82-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:31:9-33:40
+83            android:name="com.example.antrianbank.activities.LoginActivity"
+83-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:32:13-53
+84            android:exported="false" />
+84-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:33:13-37
+85        <activity
+85-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:35:9-37:40
+86            android:name="com.example.antrianbank.activities.RegisterActivity"
+86-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:36:13-56
+87            android:exported="false" />
+87-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:37:13-37
+88        <activity
+88-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:39:9-42:55
+89            android:name="com.example.antrianbank.activities.HomeActivity"
+89-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:40:13-52
+90            android:exported="false"
+90-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:41:13-37
+91            android:windowSoftInputMode="adjustPan" />
+91-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:42:13-52
+92        <activity
+92-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:44:9-46:40
+93            android:name="com.example.antrianbank.activities.PilihLayananActivity"
+93-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:45:13-60
+94            android:exported="false" />
+94-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:46:13-37
+95        <activity
+95-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:48:9-50:40
+96            android:name="com.example.antrianbank.activities.KonfirmasiAntrianActivity"
+96-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:49:13-65
+97            android:exported="false" />
+97-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:50:13-37
+98        <activity
+98-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:52:9-67:20
+99            android:name="com.example.antrianbank.activities.TiketActivity"
+99-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:53:13-53
+100            android:exported="true"
+100-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:54:13-36
+101            android:launchMode="singleTask" >
+101-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:55:13-44
+102            <intent-filter android:autoVerify="true" >
+102-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:57:13-66:29
+102-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:57:28-53
+103                <action android:name="android.intent.action.VIEW" />
+103-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:58:17-69
+103-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:58:25-66
+104
+105                <category android:name="android.intent.category.DEFAULT" />
+105-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:59:17-76
+105-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:59:27-73
+106                <category android:name="android.intent.category.BROWSABLE" />
+106-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:60:17-78
+106-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:60:27-75
+107
+108                <data android:scheme="http" />
+108-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:61:17-47
+108-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:61:23-44
+109                <data android:scheme="https" />
+109-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:61:17-47
+109-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:61:23-44
+110                <data android:host="fundbank.my.id" />
+110-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:61:17-47
+110-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:63:23-52
+111                <data android:host="www.fundbank.my.id" />
+111-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:61:17-47
+111-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:63:23-52
+112                <data android:pathPrefix="/tiket" />
+112-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:61:17-47
+112-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:65:23-50
+113            </intent-filter>
+114        </activity>
+115        <activity
+115-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:69:9-71:40
+116            android:name="com.example.antrianbank.activities.RiwayatActivity"
+116-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:70:13-55
+117            android:exported="false" />
+117-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:71:13-37
+118        <activity
+118-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:73:9-75:40
+119            android:name="com.example.antrianbank.activities.ProfilActivity"
+119-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:74:13-54
+120            android:exported="false" />
+120-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:75:13-37
+121        <activity
+121-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:77:9-79:40
+122            android:name="com.example.antrianbank.activities.StatusAntrianActivity"
+122-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:78:13-61
+123            android:exported="false" />
+123-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:79:13-37
+124
+125        <receiver
+125-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:49:9-60:20
+126            android:name="com.onesignal.notifications.receivers.FCMBroadcastReceiver"
+126-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:50:13-86
+127            android:exported="true"
+127-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:51:13-36
+128            android:permission="com.google.android.c2dm.permission.SEND" >
+128-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:52:13-73
+129
+130            <!-- High priority so OneSignal payloads can be filtered from other FCM receivers -->
+131            <intent-filter android:priority="999" >
+131-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:55:13-59:29
+131-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:55:28-50
+132                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+132-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:56:17-81
+132-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:56:25-78
+133
+134                <category android:name="com.example.antrianbank" />
+134-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:58:17-61
+134-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:58:27-58
+135            </intent-filter>
+136        </receiver>
+137
+138        <service
+138-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:62:9-68:19
+139            android:name="com.onesignal.notifications.services.HmsMessageServiceOneSignal"
+139-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:63:13-91
+140            android:exported="false" >
+140-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:64:13-37
+141            <intent-filter>
+141-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:65:13-67:29
+142                <action android:name="com.huawei.push.action.MESSAGING_EVENT" />
+142-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:66:17-81
+142-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:66:25-78
+143            </intent-filter>
+144        </service>
+145
+146        <activity
+146-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:70:9-78:20
+147            android:name="com.onesignal.notifications.activities.NotificationOpenedActivityHMS"
+147-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:71:13-96
+148            android:exported="true"
+148-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:72:13-36
+149            android:noHistory="true"
+149-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:73:13-37
+150            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+150-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:74:13-72
+151            <intent-filter>
+151-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:75:13-77:29
+152                <action android:name="android.intent.action.VIEW" />
+152-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:58:17-69
+152-->C:\Users\USER\AndroidStudioProjects\AntrianBank\app\src\main\AndroidManifest.xml:58:25-66
+153            </intent-filter>
+154        </activity>
+155
+156        <receiver
+156-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:80:9-82:39
+157            android:name="com.onesignal.notifications.receivers.NotificationDismissReceiver"
+157-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:81:13-93
+158            android:exported="true" />
+158-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:82:13-36
+159        <receiver
+159-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:83:9-90:20
+160            android:name="com.onesignal.notifications.receivers.BootUpReceiver"
+160-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:84:13-80
+161            android:exported="true" >
+161-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:85:13-36
+162            <intent-filter>
+162-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:86:13-89:29
+163                <action android:name="android.intent.action.BOOT_COMPLETED" />
+163-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:87:17-79
+163-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:87:25-76
+164                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+164-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:88:17-82
+164-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:88:25-79
+165            </intent-filter>
+166        </receiver>
+167        <receiver
+167-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:91:9-97:20
+168            android:name="com.onesignal.notifications.receivers.UpgradeReceiver"
+168-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:92:13-81
+169            android:exported="true" >
+169-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:93:13-36
+170            <intent-filter>
+170-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:94:13-96:29
+171                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+171-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:95:17-84
+171-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:95:25-81
+172            </intent-filter>
+173        </receiver>
+174
+175        <activity
+175-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:99:9-105:75
+176            android:name="com.onesignal.notifications.activities.NotificationOpenedActivity"
+176-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:100:13-93
+177            android:excludeFromRecents="true"
+177-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:101:13-46
+178            android:exported="true"
+178-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:102:13-36
+179            android:noHistory="true"
+179-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:103:13-37
+180            android:taskAffinity=""
+180-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:104:13-36
+181            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+181-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:105:13-72
+182        <activity
+182-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:106:9-111:75
+183            android:name="com.onesignal.notifications.activities.NotificationOpenedActivityAndroid22AndOlder"
+183-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:107:13-110
+184            android:excludeFromRecents="true"
+184-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:108:13-46
+185            android:exported="true"
+185-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:109:13-36
+186            android:noHistory="true"
+186-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:110:13-37
+187            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+187-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:111:13-72
+188
+189        <service
+189-->[com.onesignal:core:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\7a16f5df8b523c280b06638351bd7c17\transformed\jetified-core-5.1.6\AndroidManifest.xml:13:9-16:43
+190            android:name="com.onesignal.core.services.SyncService"
+190-->[com.onesignal:core:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\7a16f5df8b523c280b06638351bd7c17\transformed\jetified-core-5.1.6\AndroidManifest.xml:14:13-67
+191            android:exported="false"
+191-->[com.onesignal:core:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\7a16f5df8b523c280b06638351bd7c17\transformed\jetified-core-5.1.6\AndroidManifest.xml:15:13-37
+192            android:stopWithTask="true" />
+192-->[com.onesignal:core:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\7a16f5df8b523c280b06638351bd7c17\transformed\jetified-core-5.1.6\AndroidManifest.xml:16:13-40
+193        <service
+193-->[com.onesignal:core:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\7a16f5df8b523c280b06638351bd7c17\transformed\jetified-core-5.1.6\AndroidManifest.xml:17:9-20:72
+194            android:name="com.onesignal.core.services.SyncJobService"
+194-->[com.onesignal:core:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\7a16f5df8b523c280b06638351bd7c17\transformed\jetified-core-5.1.6\AndroidManifest.xml:18:13-70
+195            android:exported="false"
+195-->[com.onesignal:core:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\7a16f5df8b523c280b06638351bd7c17\transformed\jetified-core-5.1.6\AndroidManifest.xml:19:13-37
+196            android:permission="android.permission.BIND_JOB_SERVICE" />
+196-->[com.onesignal:core:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\7a16f5df8b523c280b06638351bd7c17\transformed\jetified-core-5.1.6\AndroidManifest.xml:20:13-69
+197
+198        <activity
+198-->[com.onesignal:core:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\7a16f5df8b523c280b06638351bd7c17\transformed\jetified-core-5.1.6\AndroidManifest.xml:22:9-25:75
+199            android:name="com.onesignal.core.activities.PermissionsActivity"
+199-->[com.onesignal:core:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\7a16f5df8b523c280b06638351bd7c17\transformed\jetified-core-5.1.6\AndroidManifest.xml:23:13-77
+200            android:exported="false"
+200-->[com.onesignal:core:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\7a16f5df8b523c280b06638351bd7c17\transformed\jetified-core-5.1.6\AndroidManifest.xml:24:13-37
+201            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+201-->[com.onesignal:core:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\7a16f5df8b523c280b06638351bd7c17\transformed\jetified-core-5.1.6\AndroidManifest.xml:25:13-72
+202
+203        <receiver
+203-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:29:9-40:20
+204            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+204-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:30:13-78
+205            android:exported="true"
+205-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:31:13-36
+206            android:permission="com.google.android.c2dm.permission.SEND" >
+206-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:32:13-73
+207            <intent-filter>
+207-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:33:13-35:29
+208                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+208-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:56:17-81
+208-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:56:25-78
+209            </intent-filter>
+210
+211            <meta-data
+211-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:37:13-39:40
+212                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+212-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:38:17-92
+213                android:value="true" />
+213-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:39:17-37
+214        </receiver>
+215        <!--
+216             FirebaseMessagingService performs security checks at runtime,
+217             but set to not exported to explicitly avoid allowing another app to call it.
+218        -->
+219        <service
+219-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:46:9-53:19
+220            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+220-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:47:13-82
+221            android:directBootAware="true"
+221-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:48:13-43
+222            android:exported="false" >
+222-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:49:13-37
+223            <intent-filter android:priority="-500" >
+223-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:50:13-52:29
+223-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:50:28-51
+224                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+224-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:51:17-78
+224-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:51:25-75
+225            </intent-filter>
+226        </service>
+227        <service
+227-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:54:9-63:19
+228            android:name="com.google.firebase.components.ComponentDiscoveryService"
+228-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:55:13-84
+229            android:directBootAware="true"
+229-->[com.google.firebase:firebase-common:20.4.3] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\aa353b41eb008735930de8d822c3b0f2\transformed\jetified-firebase-common-20.4.3\AndroidManifest.xml:32:13-43
+230            android:exported="false" >
+230-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:56:13-37
+231            <meta-data
+231-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:57:13-59:85
+232                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+232-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:58:17-122
+233                android:value="com.google.firebase.components.ComponentRegistrar" />
+233-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:59:17-82
+234            <meta-data
+234-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:60:13-62:85
+235                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+235-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:61:17-119
+236                android:value="com.google.firebase.components.ComponentRegistrar" />
+236-->[com.google.firebase:firebase-messaging:23.4.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\9246e2d139ee6ff93923cd88cf1a3b48\transformed\jetified-firebase-messaging-23.4.1\AndroidManifest.xml:62:17-82
+237            <meta-data
+237-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\64b1037a67fedaff84e17514616df027\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:15:13-17:85
+238                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+238-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\64b1037a67fedaff84e17514616df027\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:16:17-130
+239                android:value="com.google.firebase.components.ComponentRegistrar" />
+239-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\64b1037a67fedaff84e17514616df027\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:17:17-82
+240            <meta-data
+240-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\64b1037a67fedaff84e17514616df027\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:18:13-20:85
+241                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+241-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\64b1037a67fedaff84e17514616df027\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:19:17-127
+242                android:value="com.google.firebase.components.ComponentRegistrar" />
+242-->[com.google.firebase:firebase-installations:17.2.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\64b1037a67fedaff84e17514616df027\transformed\jetified-firebase-installations-17.2.0\AndroidManifest.xml:20:17-82
+243            <meta-data
+243-->[com.google.firebase:firebase-common-ktx:20.4.3] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\ddcdc26caf65b3a2f3d1c94148b11346\transformed\jetified-firebase-common-ktx-20.4.3\AndroidManifest.xml:12:13-14:85
+244                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+244-->[com.google.firebase:firebase-common-ktx:20.4.3] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\ddcdc26caf65b3a2f3d1c94148b11346\transformed\jetified-firebase-common-ktx-20.4.3\AndroidManifest.xml:13:17-116
+245                android:value="com.google.firebase.components.ComponentRegistrar" />
+245-->[com.google.firebase:firebase-common-ktx:20.4.3] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\ddcdc26caf65b3a2f3d1c94148b11346\transformed\jetified-firebase-common-ktx-20.4.3\AndroidManifest.xml:14:17-82
+246            <meta-data
+246-->[com.google.firebase:firebase-common:20.4.3] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\aa353b41eb008735930de8d822c3b0f2\transformed\jetified-firebase-common-20.4.3\AndroidManifest.xml:35:13-37:85
+247                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+247-->[com.google.firebase:firebase-common:20.4.3] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\aa353b41eb008735930de8d822c3b0f2\transformed\jetified-firebase-common-20.4.3\AndroidManifest.xml:36:17-109
+248                android:value="com.google.firebase.components.ComponentRegistrar" />
+248-->[com.google.firebase:firebase-common:20.4.3] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\aa353b41eb008735930de8d822c3b0f2\transformed\jetified-firebase-common-20.4.3\AndroidManifest.xml:37:17-82
+249            <meta-data
+249-->[com.google.firebase:firebase-datatransport:18.1.7] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\17d9bd2e8862c15751db8c36f0518689\transformed\jetified-firebase-datatransport-18.1.7\AndroidManifest.xml:27:13-29:85
+250                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+250-->[com.google.firebase:firebase-datatransport:18.1.7] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\17d9bd2e8862c15751db8c36f0518689\transformed\jetified-firebase-datatransport-18.1.7\AndroidManifest.xml:28:17-115
+251                android:value="com.google.firebase.components.ComponentRegistrar" />
+251-->[com.google.firebase:firebase-datatransport:18.1.7] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\17d9bd2e8862c15751db8c36f0518689\transformed\jetified-firebase-datatransport-18.1.7\AndroidManifest.xml:29:17-82
+252        </service>
+253
+254        <activity
+254-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\d6e18b6dedc19d959e53560ec55043ee\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:20:9-22:45
+255            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+255-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\d6e18b6dedc19d959e53560ec55043ee\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:20:19-85
+256            android:exported="false"
+256-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\d6e18b6dedc19d959e53560ec55043ee\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:22:19-43
+257            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+257-->[com.google.android.gms:play-services-base:18.0.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\d6e18b6dedc19d959e53560ec55043ee\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:21:19-78
+258
+259        <provider
+259-->[com.google.firebase:firebase-common:20.4.3] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\aa353b41eb008735930de8d822c3b0f2\transformed\jetified-firebase-common-20.4.3\AndroidManifest.xml:23:9-28:39
+260            android:name="com.google.firebase.provider.FirebaseInitProvider"
+260-->[com.google.firebase:firebase-common:20.4.3] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\aa353b41eb008735930de8d822c3b0f2\transformed\jetified-firebase-common-20.4.3\AndroidManifest.xml:24:13-77
+261            android:authorities="com.example.antrianbank.firebaseinitprovider"
+261-->[com.google.firebase:firebase-common:20.4.3] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\aa353b41eb008735930de8d822c3b0f2\transformed\jetified-firebase-common-20.4.3\AndroidManifest.xml:25:13-72
+262            android:directBootAware="true"
+262-->[com.google.firebase:firebase-common:20.4.3] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\aa353b41eb008735930de8d822c3b0f2\transformed\jetified-firebase-common-20.4.3\AndroidManifest.xml:26:13-43
+263            android:exported="false"
+263-->[com.google.firebase:firebase-common:20.4.3] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\aa353b41eb008735930de8d822c3b0f2\transformed\jetified-firebase-common-20.4.3\AndroidManifest.xml:27:13-37
+264            android:initOrder="100" />
+264-->[com.google.firebase:firebase-common:20.4.3] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\aa353b41eb008735930de8d822c3b0f2\transformed\jetified-firebase-common-20.4.3\AndroidManifest.xml:28:13-36
+265        <provider
+265-->[androidx.emoji2:emoji2:1.3.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\a35f43da4c8a1505db1913a7cc7027e0\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+266            android:name="androidx.startup.InitializationProvider"
+266-->[androidx.emoji2:emoji2:1.3.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\a35f43da4c8a1505db1913a7cc7027e0\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+267            android:authorities="com.example.antrianbank.androidx-startup"
+267-->[androidx.emoji2:emoji2:1.3.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\a35f43da4c8a1505db1913a7cc7027e0\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+268            android:exported="false" >
+268-->[androidx.emoji2:emoji2:1.3.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\a35f43da4c8a1505db1913a7cc7027e0\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+269            <meta-data
+269-->[androidx.emoji2:emoji2:1.3.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\a35f43da4c8a1505db1913a7cc7027e0\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+270                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+270-->[androidx.emoji2:emoji2:1.3.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\a35f43da4c8a1505db1913a7cc7027e0\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+271                android:value="androidx.startup" />
+271-->[androidx.emoji2:emoji2:1.3.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\a35f43da4c8a1505db1913a7cc7027e0\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+272            <meta-data
+272-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:34:13-36:52
+273                android:name="androidx.work.WorkManagerInitializer"
+273-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:35:17-68
+274                android:value="androidx.startup" />
+274-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:36:17-49
+275            <meta-data
+275-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\a7ec56f6c6df786a6a42b52d7658a738\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+276                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+276-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\a7ec56f6c6df786a6a42b52d7658a738\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+277                android:value="androidx.startup" />
+277-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\a7ec56f6c6df786a6a42b52d7658a738\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+278            <meta-data
+278-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+279                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+279-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+280                android:value="androidx.startup" />
+280-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+281        </provider>
+282
+283        <service
+283-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:39:9-45:35
+284            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+284-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:40:13-88
+285            android:directBootAware="false"
+285-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:41:13-44
+286            android:enabled="@bool/enable_system_alarm_service_default"
+286-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:42:13-72
+287            android:exported="false" />
+287-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:43:13-37
+288        <service
+288-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:46:9-52:35
+289            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+289-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:47:13-84
+290            android:directBootAware="false"
+290-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:48:13-44
+291            android:enabled="@bool/enable_system_job_service_default"
+291-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:49:13-70
+292            android:exported="true"
+292-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:50:13-36
+293            android:permission="android.permission.BIND_JOB_SERVICE" />
+293-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:51:13-69
+294        <service
+294-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:53:9-59:35
+295            android:name="androidx.work.impl.foreground.SystemForegroundService"
+295-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:54:13-81
+296            android:directBootAware="false"
+296-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:55:13-44
+297            android:enabled="@bool/enable_system_foreground_service_default"
+297-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:56:13-77
+298            android:exported="false" />
+298-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:57:13-37
+299
+300        <receiver
+300-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:61:9-66:35
+301            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+301-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:62:13-88
+302            android:directBootAware="false"
+302-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:63:13-44
+303            android:enabled="true"
+303-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:64:13-35
+304            android:exported="false" />
+304-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:65:13-37
+305        <receiver
+305-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:67:9-77:20
+306            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+306-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:68:13-106
+307            android:directBootAware="false"
+307-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:69:13-44
+308            android:enabled="false"
+308-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:70:13-36
+309            android:exported="false" >
+309-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:71:13-37
+310            <intent-filter>
+310-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:73:13-76:29
+311                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+311-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:74:17-87
+311-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:74:25-84
+312                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+312-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:75:17-90
+312-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:75:25-87
+313            </intent-filter>
+314        </receiver>
+315        <receiver
+315-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:78:9-88:20
+316            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+316-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:79:13-104
+317            android:directBootAware="false"
+317-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:80:13-44
+318            android:enabled="false"
+318-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:81:13-36
+319            android:exported="false" >
+319-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:82:13-37
+320            <intent-filter>
+320-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:84:13-87:29
+321                <action android:name="android.intent.action.BATTERY_OKAY" />
+321-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:85:17-77
+321-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:85:25-74
+322                <action android:name="android.intent.action.BATTERY_LOW" />
+322-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:86:17-76
+322-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:86:25-73
+323            </intent-filter>
+324        </receiver>
+325        <receiver
+325-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:89:9-99:20
+326            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+326-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:90:13-104
+327            android:directBootAware="false"
+327-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:91:13-44
+328            android:enabled="false"
+328-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:92:13-36
+329            android:exported="false" >
+329-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:93:13-37
+330            <intent-filter>
+330-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:95:13-98:29
+331                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+331-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:96:17-83
+331-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:96:25-80
+332                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+332-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:97:17-82
+332-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:97:25-79
+333            </intent-filter>
+334        </receiver>
+335        <receiver
+335-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:100:9-109:20
+336            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+336-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:101:13-103
+337            android:directBootAware="false"
+337-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:102:13-44
+338            android:enabled="false"
+338-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:103:13-36
+339            android:exported="false" >
+339-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:104:13-37
+340            <intent-filter>
+340-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:106:13-108:29
+341                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+341-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:107:17-79
+341-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:107:25-76
+342            </intent-filter>
+343        </receiver>
+344        <receiver
+344-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:110:9-121:20
+345            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+345-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:111:13-88
+346            android:directBootAware="false"
+346-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:112:13-44
+347            android:enabled="false"
+347-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:113:13-36
+348            android:exported="false" >
+348-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:114:13-37
+349            <intent-filter>
+349-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:116:13-120:29
+350                <action android:name="android.intent.action.BOOT_COMPLETED" />
+350-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:87:17-79
+350-->[com.onesignal:notifications:5.1.6] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\5fb69abd435f037c69bd7c3af073bc9e\transformed\jetified-notifications-5.1.6\AndroidManifest.xml:87:25-76
+351                <action android:name="android.intent.action.TIME_SET" />
+351-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:118:17-73
+351-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:118:25-70
+352                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+352-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:119:17-81
+352-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:119:25-78
+353            </intent-filter>
+354        </receiver>
+355        <receiver
+355-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:122:9-131:20
+356            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+356-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:123:13-99
+357            android:directBootAware="false"
+357-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:124:13-44
+358            android:enabled="@bool/enable_system_alarm_service_default"
+358-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:125:13-72
+359            android:exported="false" >
+359-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:126:13-37
+360            <intent-filter>
+360-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:128:13-130:29
+361                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+361-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:129:17-98
+361-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:129:25-95
+362            </intent-filter>
+363        </receiver>
+364        <receiver
+364-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:132:9-142:20
+365            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+365-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:133:13-78
+366            android:directBootAware="false"
+366-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:134:13-44
+367            android:enabled="true"
+367-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:135:13-35
+368            android:exported="true"
+368-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:136:13-36
+369            android:permission="android.permission.DUMP" >
+369-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:137:13-57
+370            <intent-filter>
+370-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:139:13-141:29
+371                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+371-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:140:17-88
+371-->[androidx.work:work-runtime:2.8.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\397ffd8147a7a42999233b35603f45ac\transformed\work-runtime-2.8.1\AndroidManifest.xml:140:25-85
+372            </intent-filter>
+373        </receiver>
+374
+375        <meta-data
+375-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\4402eb1cf8b7d02f0123611df433ac87\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
+376            android:name="com.google.android.gms.version"
+376-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\4402eb1cf8b7d02f0123611df433ac87\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
+377            android:value="@integer/google_play_services_version" />
+377-->[com.google.android.gms:play-services-basement:18.3.0] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\4402eb1cf8b7d02f0123611df433ac87\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
+378
+379        <service
+379-->[androidx.room:room-runtime:2.6.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f949743a371f5ddfd6c1385282a07447\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+380            android:name="androidx.room.MultiInstanceInvalidationService"
+380-->[androidx.room:room-runtime:2.6.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f949743a371f5ddfd6c1385282a07447\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+381            android:directBootAware="true"
+381-->[androidx.room:room-runtime:2.6.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f949743a371f5ddfd6c1385282a07447\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+382            android:exported="false" />
+382-->[androidx.room:room-runtime:2.6.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f949743a371f5ddfd6c1385282a07447\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+383        <service
+383-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\60be3c305a6db4478bacdda4d54dff9f\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:28:9-34:19
+384            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+384-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\60be3c305a6db4478bacdda4d54dff9f\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:29:13-103
+385            android:exported="false" >
+385-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\60be3c305a6db4478bacdda4d54dff9f\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:30:13-37
+386            <meta-data
+386-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\60be3c305a6db4478bacdda4d54dff9f\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:31:13-33:39
+387                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+387-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\60be3c305a6db4478bacdda4d54dff9f\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:32:17-94
+388                android:value="cct" />
+388-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\60be3c305a6db4478bacdda4d54dff9f\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:33:17-36
+389        </service>
+390        <service
+390-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\6da913456e18a939aa40cfedba4992b7\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:26:9-30:19
+391            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+391-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\6da913456e18a939aa40cfedba4992b7\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:27:13-117
+392            android:exported="false"
+392-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\6da913456e18a939aa40cfedba4992b7\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:28:13-37
+393            android:permission="android.permission.BIND_JOB_SERVICE" >
+393-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\6da913456e18a939aa40cfedba4992b7\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:29:13-69
+394        </service>
+395
+396        <receiver
+396-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\6da913456e18a939aa40cfedba4992b7\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:32:9-34:40
+397            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+397-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\6da913456e18a939aa40cfedba4992b7\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:33:13-132
+398            android:exported="false" />
+398-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\6da913456e18a939aa40cfedba4992b7\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:34:13-37
+399        <receiver
+399-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+400            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+400-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+401            android:directBootAware="false"
+401-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+402            android:enabled="true"
+402-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+403            android:exported="true"
+403-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+404            android:permission="android.permission.DUMP" >
+404-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+405            <intent-filter>
+405-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+406                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+406-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+406-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+407            </intent-filter>
+408            <intent-filter>
+408-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+409                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+409-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+409-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+410            </intent-filter>
+411            <intent-filter>
+411-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+412                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+412-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+412-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+413            </intent-filter>
+414            <intent-filter>
+414-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+415                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+415-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+415-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\f336aedb625d987454a52655428b1d62\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+416            </intent-filter>
+417        </receiver>
+418    </application>
+419
+420</manifest>

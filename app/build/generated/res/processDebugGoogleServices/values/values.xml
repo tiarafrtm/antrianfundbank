@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firebase_database_url" translatable="false">https://antrian-bank-a30da-default-rtdb.asia-southeast1.firebasedatabase.app</string>
+    <string name="gcm_defaultSenderId" translatable="false">378558658311</string>
+    <string name="google_api_key" translatable="false">AIzaSyAq7qWhHMB9BTpyP45OrAsFvofiX7Bqk8E</string>
+    <string name="google_app_id" translatable="false">1:378558658311:android:258cde2186f592631e37a2</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAq7qWhHMB9BTpyP45OrAsFvofiX7Bqk8E</string>
+    <string name="google_storage_bucket" translatable="false">antrian-bank-a30da.firebasestorage.app</string>
+    <string name="project_id" translatable="false">antrian-bank-a30da</string>
+</resources>

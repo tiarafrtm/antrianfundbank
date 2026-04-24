@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna Utama -->
+    <color name="orange_primary">#F97316</color>
+    <color name="orange_dark">#EA6A0A</color>
+    <color name="orange_light">#FED7AA</color>
+    <color name="orange_xlight">#FFF7ED</color>
+    <color name="orange_50">#FFF7ED</color>
+
+    <!-- Warna Teks -->
+    <color name="text_primary">#1C1C1E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_tertiary">#9CA3AF</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_orange">#F97316</color>
+
+    <!-- Background -->
+    <color name="bg_white">#FFFFFF</color>
+    <color name="bg_light">#F9FAFB</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_surface">#F3F4F6</color>
+
+    <!-- Status Antrian -->
+    <color name="status_menunggu">#6B7280</color>
+    <color name="status_menunggu_bg">#F3F4F6</color>
+    <color name="status_siap">#F97316</color>
+    <color name="status_siap_bg">#FFF7ED</color>
+    <color name="status_dipanggil">#059669</color>
+    <color name="status_dipanggil_bg">#ECFDF5</color>
+    <color name="status_selesai">#059669</color>
+    <color name="status_batal">#DC2626</color>
+    <color name="status_batal_bg">#FEF2F2</color>
+
+    <!-- Lain -->
+    <color name="divider">#E5E7EB</color>
+    <color name="stroke">#E5E7EB</color>
+    <color name="shadow">#1A000000</color>
+    <color name="error">#DC2626</color>
+    <color name="success">#059669</color>
+    <color name="warning">#F59E0B</color>
+
+    <!-- Material colors -->
+    <color name="colorPrimary">#F97316</color>
+    <color name="colorPrimaryVariant">#EA6A0A</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#1C1C1E</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorBackground">#F9FAFB</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnBackground">#1C1C1E</color>
+    <color name="colorOnSurface">#1C1C1E</color>
+    <color name="colorError">#DC2626</color>
+    <color name="colorOnError">#FFFFFF</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

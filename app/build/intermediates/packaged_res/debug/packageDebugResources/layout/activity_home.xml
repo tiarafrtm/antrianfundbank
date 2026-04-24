@@ -1,0 +1,537 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/swipeRefresh"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Header Section -->
+            <RelativeLayout
+                android:id="@+id/headerLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_header_orange"
+                android:paddingTop="32dp"
+                android:paddingBottom="40dp"
+                android:paddingHorizontal="20dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_alignParentTop="true">
+                    <TextView
+                        android:id="@+id/tvHalo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Halo,"
+                        android:textColor="@color/white"
+                        android:textSize="14sp"
+                        android:fontFamily="@font/poppins_regular" />
+                    <TextView
+                        android:id="@+id/tvSapaan"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Nasabah! 👋"
+                        android:textColor="@color/white"
+                        android:textSize="18sp"
+                        android:fontFamily="@font/poppins_bold"
+                        android:layout_marginTop="-2dp"/>
+                    <TextView
+                        android:id="@+id/tvTanggal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Sabtu, 04 Apr 2026"
+                        android:textColor="#F5F5F5"
+                        android:alpha="0.8"
+                        android:textSize="11sp"
+                        android:fontFamily="@font/poppins_regular"
+                        android:layout_marginTop="2dp"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_alignParentTop="true"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+                    <FrameLayout
+                        android:id="@+id/btnNotifikasi"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="12dp">
+                        <ImageView
+                            android:layout_width="26dp"
+                            android:layout_height="26dp"
+                            android:src="@drawable/ic_notification"
+                            app:tint="@color/white" />
+                        <View
+                            android:id="@+id/notifBadge"
+                            android:layout_width="8dp"
+                            android:layout_height="8dp"
+                            android:layout_gravity="top|end"
+                            android:layout_marginTop="1dp"
+                            android:background="@drawable/bg_badge_red" />
+                    </FrameLayout>
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/btnProfil"
+                        android:layout_width="38dp"
+                        android:layout_height="38dp"
+                        android:background="@color/white"
+                        android:padding="6dp"
+                        android:src="@drawable/ic_person"
+                        app:shapeAppearanceOverlay="@style/CircleImage"
+                        app:tint="@color/orange_primary" />
+                </LinearLayout>
+            </RelativeLayout>
+
+            <!-- Main Content Container -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-30dp"
+                android:orientation="vertical"
+                android:paddingHorizontal="20dp"
+                android:paddingBottom="40dp">
+
+                <!-- 1. ANTRIAN AKTIF CARD -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/layoutAntrianAktifHome"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="24dp"
+                    android:visibility="gone"
+                    app:cardCornerRadius="28dp"
+                    app:cardElevation="8dp"
+                    app:strokeWidth="0dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        android:padding="24dp">
+
+                        <TextView
+                            android:id="@+id/tvHeaderAntrianHome"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="ANTRIAN AKTIF"
+                            android:textColor="@color/orange_primary"
+                            android:fontFamily="@font/poppins_bold"
+                            android:textSize="11sp"
+                            android:letterSpacing="0.2" />
+
+                        <TextView
+                            android:id="@+id/tvNomorAntrianHome"
+                            android:layout_width="100dp"
+                            android:layout_height="100dp"
+                            android:layout_marginTop="16dp"
+                            android:background="@drawable/bg_circle_orange"
+                            android:gravity="center"
+                            android:text="001"
+                            android:textColor="@color/white"
+                            android:textSize="40sp"
+                            android:fontFamily="@font/poppins_bold" />
+
+                        <TextView
+                            android:id="@+id/tvLayananHome"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="12dp"
+                            android:text="TELLER"
+                            android:fontFamily="@font/poppins_bold"
+                            android:textSize="18sp"
+                            android:textColor="#1F2937"
+                            android:textAllCaps="true" />
+
+                        <View
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:layout_marginVertical="20dp"
+                            android:background="#F3F4F6" />
+
+                        <!-- Statistik 3 Kolom (SEJAJAR & SIMETRIS) -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:baselineAligned="false"
+                            android:weightSum="3">
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center"
+                                android:orientation="vertical">
+                                <TextView
+                                    android:id="@+id/tvPosisiHome"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="48dp"
+                                    android:gravity="center"
+                                    android:text="1"
+                                    android:textColor="@color/orange_primary"
+                                    android:fontFamily="@font/poppins_bold"
+                                    android:textSize="16sp" />
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Posisi"
+                                    android:textSize="10sp"
+                                    android:fontFamily="@font/poppins_medium"
+                                    android:textColor="#9CA3AF" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center"
+                                android:orientation="vertical">
+                                <TextView
+                                    android:id="@+id/tvSisaAntrianHome"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="48dp"
+                                    android:gravity="center"
+                                    android:text="0"
+                                    android:textColor="#374151"
+                                    android:fontFamily="@font/poppins_bold"
+                                    android:textSize="16sp" />
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Sisa Antrian"
+                                    android:textSize="10sp"
+                                    android:fontFamily="@font/poppins_medium"
+                                    android:textColor="#9CA3AF" />
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center"
+                                android:orientation="vertical">
+                                <TextView
+                                    android:id="@+id/tvEstimasiHome"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="48dp"
+                                    android:gravity="center"
+                                    android:text="±5\nMenit"
+                                    android:textColor="#374151"
+                                    android:fontFamily="@font/poppins_bold"
+                                    android:textSize="16sp"
+                                    android:lineSpacingExtra="-2dp" />
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Estimasi"
+                                    android:textSize="10sp"
+                                    android:fontFamily="@font/poppins_medium"
+                                    android:textColor="#9CA3AF" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                        <!-- Panel Status & Timer -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="24dp"
+                            android:background="@drawable/bg_input_modern"
+                            android:orientation="vertical"
+                            android:padding="12dp"
+                            android:gravity="center">
+                            
+                            <TextView
+                                android:id="@+id/tvSedangDilayaniHome"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Menunggu panggilan loket..."
+                                android:fontFamily="@font/poppins_semibold"
+                                android:textSize="12sp"
+                                android:textColor="#6B7280" />
+
+                            <TextView
+                                android:id="@+id/tvTimerHome"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="4dp"
+                                android:text="Durasi Menunggu: 00:00:00"
+                                android:fontFamily="@font/poppins_medium"
+                                android:textSize="11sp"
+                                android:textColor="@color/orange_primary" />
+                        </LinearLayout>
+
+                        <!-- Actions -->
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnTiketAntrianHome"
+                            android:layout_width="match_parent"
+                            android:layout_height="56dp"
+                            android:layout_marginTop="20dp"
+                            android:text="LIHAT TIKET ANTRIAN"
+                            app:cornerRadius="16dp"
+                            app:backgroundTint="@color/orange_primary"
+                            android:fontFamily="@font/poppins_bold"
+                            android:textSize="14sp" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnBatalkanAntrianHome"
+                            style="@style/Widget.MaterialComponents.Button.TextButton"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="BATALKAN ANTRIAN"
+                            android:textColor="#EF4444"
+                            android:fontFamily="@font/poppins_bold"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- 2. LAYANAN PERBANKAN SECTION -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/layoutLayananPerbankan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="24dp"
+                    android:visibility="gone"
+                    app:cardCornerRadius="24dp"
+                    app:cardElevation="6dp"
+                    app:strokeWidth="0dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Layanan Perbankan"
+                            android:textColor="#374151"
+                            android:fontFamily="@font/poppins_bold"
+                            android:textSize="15sp"
+                            android:layout_marginBottom="16dp"/>
+                        <LinearLayout
+                            android:id="@+id/cardAmbilAntrian"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:background="@drawable/bg_input_modern"
+                            android:gravity="center_vertical"
+                            android:padding="16dp"
+                            android:layout_marginBottom="12dp">
+                            <ImageView
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:background="@drawable/bg_icon_soft"
+                                android:padding="8dp"
+                                android:src="@drawable/ic_bank"
+                                app:tint="@color/orange_primary" />
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="16dp"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Ambil Antrian"
+                                    android:fontFamily="@font/poppins_bold"
+                                    android:textSize="14sp"
+                                    android:textColor="#1F2937" />
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Pilih layanan Teller atau CS"
+                                    android:fontFamily="@font/poppins_regular"
+                                    android:textSize="11sp"
+                                    android:textColor="#6B7280" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <LinearLayout
+                            android:id="@+id/cardRiwayatAntrian"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:background="@drawable/bg_input_modern"
+                            android:gravity="center_vertical"
+                            android:padding="16dp">
+                            <ImageView
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:background="@drawable/bg_icon_soft_blue"
+                                android:padding="8dp"
+                                android:src="@drawable/ic_history"
+                                app:tint="#0284C7" />
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="16dp"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Riwayat Antrian"
+                                    android:fontFamily="@font/poppins_bold"
+                                    android:textSize="14sp"
+                                    android:textColor="#1F2937" />
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="Lihat daftar kunjungan Anda"
+                                    android:fontFamily="@font/poppins_regular"
+                                    android:textSize="11sp"
+                                    android:textColor="#6B7280" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- 3. INFORMASI & PROMO SECTION -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="24dp"
+                    app:cardCornerRadius="24dp"
+                    app:cardElevation="6dp"
+                    app:strokeWidth="0dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Informasi &amp; Promo"
+                            android:textColor="#374151"
+                            android:fontFamily="@font/poppins_bold"
+                            android:textSize="15sp"
+                            android:layout_marginBottom="16dp"/>
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="140dp">
+                            <androidx.viewpager2.widget.ViewPager2
+                                android:id="@+id/viewPagerBanner"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent" />
+                            <com.google.android.material.tabs.TabLayout
+                                android:id="@+id/tabIndicator"
+                                android:layout_width="wrap_content"
+                                android:layout_height="10dp"
+                                android:layout_gravity="bottom|center_horizontal"
+                                android:layout_marginBottom="10dp"
+                                android:background="@android:color/transparent"
+                                app:tabBackground="@drawable/bg_indicator_line"
+                                app:tabGravity="center"
+                                app:tabIndicatorHeight="0dp"
+                                app:tabMaxWidth="10dp"
+                                app:tabPaddingStart="4dp"
+                                app:tabPaddingEnd="4dp"
+                                app:tabRippleColor="@null" />
+                        </FrameLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- 4. LOKASI & BANTUAN SECTION -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="20dp"
+                    app:cardCornerRadius="24dp"
+                    app:cardElevation="6dp"
+                    app:strokeWidth="0dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Lokasi &amp; Bantuan"
+                            android:textColor="#374151"
+                            android:fontFamily="@font/poppins_bold"
+                            android:textSize="15sp"
+                            android:layout_marginBottom="16dp"/>
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:weightSum="2">
+                            <LinearLayout
+                                android:id="@+id/cardLokasiAtm"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:background="@drawable/bg_input_modern"
+                                android:orientation="vertical"
+                                android:padding="16dp"
+                                android:layout_marginEnd="6dp"
+                                android:gravity="center">
+                                <ImageView
+                                    android:layout_width="28dp"
+                                    android:layout_height="28dp"
+                                    android:src="@drawable/ic_location"
+                                    app:tint="@color/orange_primary"/>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="6dp"
+                                    android:text="Lokasi Cabang"
+                                    android:fontFamily="@font/poppins_semibold"
+                                    android:textSize="12sp"
+                                    android:textColor="#374151"/>
+                            </LinearLayout>
+                            <LinearLayout
+                                android:id="@+id/cardBantuan"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:background="@drawable/bg_input_modern"
+                                android:orientation="vertical"
+                                android:padding="16dp"
+                                android:layout_marginStart="6dp"
+                                android:gravity="center">
+                                <ImageView
+                                    android:layout_width="28dp"
+                                    android:layout_height="28dp"
+                                    android:src="@drawable/ic_help"
+                                    app:tint="@color/orange_primary"/>
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="6dp"
+                                    android:text="Bantuan"
+                                    android:fontFamily="@font/poppins_semibold"
+                                    android:textSize="12sp"
+                                    android:textColor="#374151"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

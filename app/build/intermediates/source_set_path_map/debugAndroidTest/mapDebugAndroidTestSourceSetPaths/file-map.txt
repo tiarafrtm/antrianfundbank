@@ -1,0 +1,5 @@
+com.example.antrianbank.test.app-jetified-core-1.6.1-0 C:\Users\USER\.gradle\caches\9.0-milestone-1\transforms\dc8c9d732bb0dfd1d48404b9751a2a49\transformed\jetified-core-1.6.1\res
+com.example.antrianbank.test.app-androidTest-1 C:\Users\USER\AndroidStudioProjects\AntrianBank\app\build\generated\res\resValues\androidTest\debug
+com.example.antrianbank.test.app-mergeDebugAndroidTestResources-2 C:\Users\USER\AndroidStudioProjects\AntrianBank\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.antrianbank.test.app-mergeDebugAndroidTestResources-3 C:\Users\USER\AndroidStudioProjects\AntrianBank\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.antrianbank.test.app-debugAndroidTest-4 C:\Users\USER\AndroidStudioProjects\AntrianBank\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

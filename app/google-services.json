@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "378558658311",
+    "firebase_url": "https://antrian-bank-a30da-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "antrian-bank-a30da",
+    "storage_bucket": "antrian-bank-a30da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378558658311:android:258cde2186f592631e37a2",
+        "android_client_info": {
+          "package_name": "com.example.antrianbank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAq7qWhHMB9BTpyP45OrAsFvofiX7Bqk8E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
